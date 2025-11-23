@@ -1,0 +1,19 @@
+{
+  "name": "patterns-ts",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "adapter": "tsx ./patterns/adapter/index.ts",
+    "singleton": "tsx ./patterns/singleton/index.ts",
+    "di": "tsx ./patterns/dependencyInjection/index.ts",
+    "observer": "tsx ./patterns/observer/index.ts",
+    "factory": "tsx ./patterns/factory/index.ts",
+    "decorator": "tsx ./patterns/decorator/index.ts",
+    "others:decorator": "tsx ./others/decorator/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6"
+  }
+}
